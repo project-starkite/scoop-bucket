@@ -1,19 +1,19 @@
 {
-    "version": "0.12.3",
+    "version": "0.13.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/project-starkite/starkite/releases/download/v0.12.3/kite_0.12.3_windows_amd64.zip",
+            "url": "https://github.com/project-starkite/starkite/releases/download/v0.13.0/kite_0.13.0_windows_amd64.zip",
             "bin": [
                 "kite.exe"
             ],
-            "hash": "42289555d9fe1f13c710f7224da86bd30521e142b7168e29c0d77a32ea1b0f75"
+            "hash": "fcf93e84e0d6ed1fcc2bab53f7369be958eecc1ca2f495c2877fc476e6581c7d"
         },
         "arm64": {
-            "url": "https://github.com/project-starkite/starkite/releases/download/v0.12.3/kite_0.12.3_windows_arm64.zip",
+            "url": "https://github.com/project-starkite/starkite/releases/download/v0.13.0/kite_0.13.0_windows_arm64.zip",
             "bin": [
                 "kite.exe"
             ],
-            "hash": "3d1122ffe8ca34a4f4e693e63232906d750b69a0482582e099b52a5d5e4a6c97"
+            "hash": "1956c20ba287b4db597ab25cdc6ca6d29e0f272bb59a67509212b4e58de16c21"
         }
     },
     "homepage": "https://starkite.dev",
